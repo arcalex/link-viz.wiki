@@ -1,0 +1,1 @@
+link-viz is the web-based frontend visualization component in project LinkGate for scalable web archive visualization. link-viz communicates with the link-serv component where graph data is stored using an API defined in link-serv.
