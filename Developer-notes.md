@@ -16,3 +16,6 @@ See also the Wikipedia pages for[Vue.js](https://en.wikipedia.org/wiki/Vue.js) a
 
 Vue School (www.vueschool.io) is a very useful learning resource for the Vue libraries (vue, vue-router, and vuex) and Nuxt. Additionally, Vue Mastery (www.vuemastery.com) provides Vue-related training courses, but only the introduction course and one lesson from the rest of the courses are offered for free.
 
+Graph rendering is using Vis.js, "a dynamic, browser-based visualization library":
+
+https://visjs.org/
