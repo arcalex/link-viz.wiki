@@ -19,3 +19,7 @@ Vue School (www.vueschool.io) is a very useful learning resource for the Vue lib
 Graph rendering is using Vis.js, "a dynamic, browser-based visualization library":
 
 https://visjs.org/
+
+As for deployment, "Nuxt.js lets you choose between three modes to deploy your application: SSR, Static Generated, or SPA":
+
+https://nuxtjs.org/guide/commands/#production-deployment
