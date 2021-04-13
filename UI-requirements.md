@@ -1,3 +1,5 @@
+NOTE: What follows currently describes an early conception of the user interface flow that was later superseded by a design that combines match selection and graph visualization into one page.
+
 link-viz as a web-based application comprises 3 pages at a minimum:
 
 * Landing
